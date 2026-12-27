@@ -1,0 +1,9 @@
+{
+  "name": "vui-hoc-tieng-viet-1",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs", "test": "node --test 'test/*.test.mjs'" },
+  "engines": { "node": ">=24" },
+  "dependencies": { "@fontsource/andika": "^5.0.0", "@fontsource/baloo-2": "^5.0.0" }
+}

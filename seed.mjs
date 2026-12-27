@@ -1,0 +1,133 @@
+// Dữ liệu ban đầu. q(mức, câu hỏi, hình, [phương án], vị trí đáp án đúng tính từ 0)
+const q = (level, prompt, picture, options, answer) => ({ level, prompt, picture, options, answer });
+const HINH = 'Nhìn hình, chọn tiếng đúng';
+
+export const classes = [
+  { name: '1/8', size: 34, teams: 3 },
+  { name: '1/10', size: 34, teams: 3 },
+];
+
+export const lessons = [
+  {
+    title: 'Bài 35: Ôn tập', book: 'Tập 1',
+    rimes: ['an', 'ăn', 'ân', 'on', 'ôn', 'ơn', 'en', 'ên', 'in', 'un'],
+    words: ['an', 'ăn', 'ân', 'on', 'ôn', 'ơn', 'en', 'ên', 'in', 'un', 'bàn', 'lớn', 'khôn', 'bạn', 'con', 'mận', 'thân'],
+    scene: '👧📖💡👦✏️', caption: 'Đôi bạn học bài bên đèn',
+    lead: 'Các em vừa gặp lại những vần nào? Cô trò mình cùng ôn tập nhé!',
+    questions: [
+      q(1, HINH, '🔋', ['pin', 'đèn', 'bàn', 'nến'], 0),
+      q(1, HINH, '🕯️', ['sên', 'nến', 'pin', 'chân'], 1),
+      q(1, HINH, '🐌', ['sơn', 'nến', 'sên', 'son'], 2),
+      q(1, HINH, '🦶', ['chân', 'khăn', 'bàn', 'lớn'], 0),
+      q(1, HINH, '🐷', ['trăn', 'chồn', 'sên', 'lợn'], 3),
+      q(2, 'Ghép: kh + ăn', '', ['khan', 'khăn', 'khen', 'khôn'], 1),
+      q(2, 'Ghép: b + an + dấu huyền', '', ['bạn', 'bán', 'bàn', 'ban'], 2),
+      q(2, 'Tiếng nào có vần ôn?', '', ['khôn', 'con', 'lớn', 'bạn'], 0),
+      q(2, 'Tiếng nào có vần ân?', '', ['bạn', 'khăn', 'chăn', 'mận'], 3),
+      q(3, 'Chọn tiếng điền vào chỗ trống: Bé và … cùng chơi.', '', ['bàn', 'bạn', 'bán'], 1),
+      q(3, 'Từ nào là tên con vật?', '', ['cái khăn', 'ngọn nến', 'con trăn', 'cục pin'], 2),
+      q(3, 'Cái gì thân sáp bé xinh, thắp lên lửa nhỏ lung linh trong nhà?', '', ['cây nến', 'cái bàn', 'quả mận'], 0),
+    ],
+  },
+  {
+    title: 'Bài 61: ong ông ung ưng', book: 'Tập 1',
+    rimes: ['ong', 'ông', 'ung', 'ưng'],
+    words: ['ong', 'ông', 'ung', 'ưng', 'bóng', 'sông', 'thùng', 'rừng', 'trống', 'trứng', 'võng', 'vùng', 'gừng', 'công'],
+    scene: '🌳🐝🌻🐝🌷🌳', caption: 'Ong bay trong vườn hoa', review: 'Bài 35: Ôn tập',
+    lead: 'Trong tranh có con gì đang bay? Tiếng đó có vần gì mới?',
+    questions: [
+      q(1, HINH, '🐝', ['ông', 'ong', 'ung', 'ưng'], 1),
+      q(1, HINH, '🎈', ['bóng', 'sông', 'sừng', 'thùng'], 0),
+      q(1, HINH, '🥚', ['trống', 'rừng', 'trứng', 'bóng'], 2),
+      q(1, HINH, '🌲🌲🌲', ['sông', 'võng', 'trống', 'rừng'], 3),
+      q(1, HINH, '🥁', ['trống', 'trứng', 'thùng', 'rừng'], 0),
+      q(2, 'Ghép: s + ông', '', ['song', 'sông', 'sung', 'sưng'], 1),
+      q(2, 'Ghép: r + ưng + dấu huyền', '', ['rưng', 'rụng', 'rừng', 'rùng'], 2),
+      q(2, 'Tiếng nào có vần ung?', '', ['thùng', 'rừng', 'sông', 'ong'], 0),
+      q(2, 'Tiếng nào có vần ưng?', '', ['vùng', 'võng', 'trống', 'gừng'], 3),
+      q(3, 'Chọn tiếng điền vào chỗ trống: Thuyền trôi trên dòng …', '', ['sông', 'sừng', 'sung'], 0),
+      q(3, 'Từ nào là tên con vật?', '', ['cái võng', 'con công', 'dòng sông', 'quả bóng'], 1),
+      q(3, 'Con gì bé tí, chăm chỉ suốt ngày, bay khắp vườn cây, tìm hoa làm mật?', '', ['con kiến', 'con công', 'con ong'], 2),
+    ],
+  },
+  {
+    title: 'Bài 62: iêc iên iêp', book: 'Tập 1',
+    rimes: ['iêc', 'iên', 'iêp'],
+    words: ['iêc', 'iên', 'iêp', 'xiếc', 'biển', 'thiệp', 'tiệc', 'kiến', 'điệp', 'việc', 'điện', 'tiếp', 'biếc', 'viên'],
+    scene: '🏝️🌊⛵🐟🏝️', caption: 'Biển xanh, thuyền và đảo nhỏ', review: 'Bài 61: ong ông ung ưng',
+    lead: 'Tranh vẽ cảnh ở đâu? Tiếng “biển” có vần gì mới?',
+    questions: [
+      q(1, HINH, '🐜', ['kiến', 'biển', 'điện', 'tiệc'], 0),
+      q(1, HINH, '🌊', ['viên', 'biển', 'kiến', 'việc'], 1),
+      q(1, HINH, '🎪', ['tiệc', 'thiệp', 'xiếc', 'điện'], 2),
+      q(1, HINH, '💌', ['kiến', 'biển', 'việc', 'thiệp'], 3),
+      q(2, 'Ghép: k + iên + dấu sắc', '', ['kiến', 'kiếp', 'kiên', 'biến'], 0),
+      q(2, 'Tiếng nào có vần iêp?', '', ['xiếc', 'tiếp', 'kiến', 'biển'], 1),
+      q(2, 'Tiếng nào có vần iêc?', '', ['điện', 'thiệp', 'viên', 'việc'], 3),
+      q(2, 'Tiếng nào có vần iên?', '', ['tiệc', 'điệp', 'biển', 'xiếc'], 2),
+      q(3, 'Chọn tiếng điền vào chỗ trống: Bé làm … nhà giúp mẹ.', '', ['việc', 'viên', 'biển'], 0),
+      q(3, 'Con gì nho nhỏ, đi lại từng đàn, gặp mồi khiêng sang, cùng nhau về tổ?', '', ['con cá', 'con kiến', 'con gà'], 1),
+      q(3, 'Ở nhà, em không được chạm tay vào ổ nào?', '', ['ổ bánh', 'ổ rơm', 'ổ điện'], 2),
+    ],
+  },
+  {
+    title: 'Đôi tai xấu xí', book: 'Tập 2', rimes: [], words: [],
+    scene: '🌿🐰🥕🌿', caption: 'Chú thỏ có đôi tai dài',
+    lead: 'Thỏ có đặc điểm gì? Vì sao thỏ buồn? Chúng ta cùng tìm hiểu nhé!',
+    questions: [
+      q(1, 'Đây là con gì?', '🐰', ['con thỏ', 'con mèo', 'con gà', 'con cá'], 0),
+      q(1, 'Con vật nào có đôi tai dài?', '', ['con cá', 'con thỏ', 'con rùa', 'con gà'], 1),
+      q(1, 'Đây là con gì?', '🐘', ['con ngựa', 'con trâu', 'con voi', 'con lợn'], 2),
+      q(2, 'Con gì có bướu trên lưng, trời nắng, cổ khát vẫn băng dặm dài?', '', ['con ngựa', 'con lạc đà', 'con bò', 'con dê'], 1),
+      q(2, 'Con gì đuôi ngắn tai dài, mắt hồng lông mượt, có tài chạy nhanh?', '', ['con thỏ', 'con rùa', 'con voi', 'con mèo'], 0),
+      q(3, 'Con gì da tựa mo lang, sừng dọc sống mũi, lang thang trong rừng?', '', ['con hươu', 'con trâu', 'con tê giác', 'con voi'], 2),
+      q(3, 'Con gì vốn có biệt tài, nuôi con trong túi, nhảy dài chẳng rơi?', '', ['con khỉ', 'con ếch', 'con sóc', 'con chuột túi'], 3),
+    ],
+  },
+  {
+    title: 'Rửa tay trước khi ăn', book: 'Tập 2', rimes: [], words: [],
+    scene: '💧👐🧼🫧', caption: 'Rửa tay cho sạch nhé!',
+    lead: 'Các bạn nhỏ làm gì để giữ gìn sức khoẻ trước bữa ăn?',
+    questions: [
+      q(1, 'Đây là gì?', '🧼', ['xà phòng', 'cái cốc', 'quả táo', 'cái bát'], 0),
+      q(1, 'Đây là gì?', '👐', ['bàn chân', 'bàn tay', 'cái bàn', 'đôi tai'], 1),
+      q(2, 'Em cần rửa tay khi nào?', '', ['trước khi ăn', 'khi đang ngủ', 'khi đang hát'], 0),
+      q(2, 'Em rửa tay bằng gì cho sạch?', '', ['bút và vở', 'cát', 'nước và xà phòng'], 2),
+      q(3, 'Chọn từ điền vào chỗ trống: Rửa tay giúp em phòng …', '', ['bài', 'bệnh', 'bạn'], 1),
+      q(3, 'Chọn câu viết đầy đủ và đúng.', '', ['Em rửa tay sạch sẽ.', 'rửa em tay sạch', 'Sạch tay em rửa sẽ.'], 0),
+    ],
+  },
+  {
+    title: 'Giải thưởng tình bạn', book: 'Tập 2', rimes: [], words: [],
+    scene: '🌳🦌🏁🦌🌳', caption: 'Nai và hoẵng cùng chạy thi',
+    lead: 'Nai và hoẵng đã làm gì để cùng nhận giải thưởng? Mình cùng đọc bài nhé!',
+    situation: 'Nai và hoẵng đang chạy đua thì hoẵng vấp ngã. Theo em, nai sẽ làm gì?',
+    questions: [
+      q(1, 'Đây là con gì?', '🦌', ['con nai', 'con gà', 'con cá'], 0),
+      q(2, 'Bạn bị ngã, em nên làm gì?', '', ['cười bạn', 'đỡ bạn dậy', 'bỏ đi'], 1),
+      q(3, 'Chọn từ điền vào chỗ trống: Bạn bè cần … nhau.', '', ['giúp đỡ', 'trêu chọc', 'xô đẩy'], 0),
+    ],
+  },
+  {
+    title: 'Khi mẹ vắng nhà', book: 'Tập 2', rimes: [], words: [],
+    scene: '🏠🐐🚪🐺', caption: 'Có tiếng gõ cửa…',
+    lead: 'Khi mẹ vắng nhà, đàn dê con đã làm gì? Mình cùng đọc bài nhé!',
+    situation: 'Em đang ở nhà một mình thì có người lạ gõ cửa. Em sẽ làm gì?',
+    questions: [
+      q(1, 'Đây là gì?', '🚪', ['cái cửa', 'cái bàn', 'cái ghế'], 0),
+      q(2, 'Ở nhà một mình, có người lạ gọi cửa, em nên làm gì?', '', ['mở cửa ngay', 'không mở cửa', 'chạy ra đường'], 1),
+      q(3, 'Chọn từ điền vào chỗ trống: Em … lời mẹ dặn.', '', ['quên', 'cãi', 'nghe'], 2),
+    ],
+  },
+  {
+    title: 'Nếu không may bị lạc', book: 'Tập 2', rimes: [], words: [],
+    scene: '🎡🌳👦❓🌳', caption: 'Bạn nhỏ đi chơi công viên',
+    lead: 'Bạn nhỏ trong bài đã làm gì khi bị lạc? Mình cùng đọc bài nhé!',
+    situation: 'Em đi chơi công viên cùng bố mẹ và bị lạc. Lúc đó em sẽ làm gì?',
+    questions: [
+      q(1, 'Đây là ai?', '👮', ['chú công an', 'bác nông dân', 'cô ca sĩ'], 0),
+      q(2, 'Khi bị lạc, em nên nhờ ai giúp?', '', ['người lạ rủ đi chơi', 'chú công an', 'không nhờ ai'], 1),
+      q(3, 'Em cần nhớ điều gì để người lớn giúp khi bị lạc?', '', ['tên một bài hát', 'món ăn em thích', 'số điện thoại của bố mẹ'], 2),
+    ],
+  },
+];
